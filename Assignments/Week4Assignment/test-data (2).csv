@@ -1,0 +1,11 @@
+id,title,category,sampleInput,expected
+"TD-001","Positive sample for Add Item to Shopping Cart","Positive","As a shopper, I want to add a product to my shopping cart from the product detail page so that I can collect items I intend to purchase.
+Acc (sample 1)","AC 1: Adding a Single Item (expectation 1)"
+"TD-002","Negative sample for Add Item to Shopping Cart","Negative","As a shopper, I want to add a product to my shopping cart from the product detail page so that I can collect items I intend to purchase.
+Acc (sample 2)","AC 1: Adding a Single Item (expectation 2)"
+"TD-003","Edge sample for Add Item to Shopping Cart","Edge","As a shopper, I want to add a product to my shopping cart from the product detail page so that I can collect items I intend to purchase.
+Acc (sample 3)","AC 1: Adding a Single Item (expectation 3)"
+"TD-004","Non-Functional sample for Add Item to Shopping Cart","Non-Functional","As a shopper, I want to add a product to my shopping cart from the product detail page so that I can collect items I intend to purchase.
+Acc (sample 4)","AC 1: Adding a Single Item (expectation 4)"
+"TD-005","Authorization sample for Add Item to Shopping Cart","Authorization","As a shopper, I want to add a product to my shopping cart from the product detail page so that I can collect items I intend to purchase.
+Acc (sample 5)","AC 1: Adding a Single Item (expectation 5)"
